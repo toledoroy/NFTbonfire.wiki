@@ -1,9 +1,12 @@
 
 ## Persona 2.0 – Personal Brand
 * Instant DAO
-* Gig Marketplace 
+* Gig Marketplace - Mint your offers
 
 ## Spaces
+
+Customized Private Spaces for a fee (docs, videos, audio, special offers, etc')
+
 * Work-spaces – collaboration & productivity tools
 * Public spaces – easy onboarding for normies
 * Community owned products
