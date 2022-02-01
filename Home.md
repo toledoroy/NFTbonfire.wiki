@@ -1,1 +1,1 @@
-Welcome to the NFTbonfire wiki!
+Welcome to the NFT Bonfire wiki!
