@@ -1,6 +1,7 @@
 
 ## Persona 2.0 – Personal Brand
 * Instant DAO
+* Mint your content (posts/articles)
 * Gig Marketplace - Mint your offers
 
 ## Spaces
