@@ -6,7 +6,7 @@
 
 ## Spaces
 
-Customized Private Spaces for a fee (docs, videos, audio, special offers, etc')
+Mint NFTs with special powers - customized Private Spaces (docs, videos, audio, special offers, etc')
 
 * Work-spaces – collaboration & productivity tools
 * Public spaces – easy onboarding for normies
