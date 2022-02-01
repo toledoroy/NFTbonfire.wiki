@@ -1,3 +1,5 @@
+## What is a social network?
+
 A social network, in essence, is a web2 service that holds private convos between network participants. 
 Though conversations, by default, before they were mined for data, were temporary & mutable.
 
