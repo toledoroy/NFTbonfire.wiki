@@ -15,4 +15,8 @@ Here we work on adding utility to NFTs and make them into what they're supposed 
 * **Gig Marketplace** - Got some virtual skills? Why don't you mint them as NFTs. Each NFT representing a unit of service, or a gig you're willing to perform. Once completed, the NFTs return to you and you can sell them again, and again, and again. 
 * **Companies as NFTs** - An entire company in an NFT. Bank account, registration, permits, IP, and assets. The whole thing, up and running in just 1 click.
 
+## What is an NFT
+NFT is not art, it's not a collectible, and it's not even really a thing. NFT is really just a representation of a thing, plus a bank account. 
+
+Just about anything physical and abstract can be represented by an NFT (as long as it's not fungible anyway...) and anything represented can be traded. The only limit is our imagination. 
 
