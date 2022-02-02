@@ -9,11 +9,12 @@ Here we work on adding utility to NFTs and make them into what they're supposed 
 
 ## Cool we do with NFTs
 * **Personas** - Imagine that you leave Facebook but keep your profile and take it with you to twitter. Never fill in those details again! 
-* **Instant spaces** - Think of NFTs as tickets and these tickets allow you enter some cool parties/events/places. 
+* **Instant spaces** - Think of NFTs as tickets and these tickets allow you enter some cool parties/events/places. We automatically augment every NFT collection with a private space, for the community. No configuration necessary! 
 
 ## Cool things we will do with NFTs
+* **Publication** - Did you write something so great that it should be stored forever? No problem! Put your thoughts into NFTs and save them on the blockchain. 
 * **Gig Marketplace** - Got some virtual skills? Why don't you mint them as NFTs. Each NFT representing a unit of service, or a gig you're willing to perform. Once completed, the NFTs return to you and you can sell them again, and again, and again. 
-* **Companies as NFTs** - An entire company in an NFT. Bank account, registration, permits, IP, and assets. The whole thing, up and running in just 1 click.
+* **Companies as NFTs** - An entire business in an NFT. Bank account, registration, permits, IP, and assets. The whole thing, up and running in just 1 click.
 
 ## What is an NFT
 NFT is not art, it's not a collectible, and it's not even really a thing. NFT is really just a representation of a thing, plus a bank account. 
