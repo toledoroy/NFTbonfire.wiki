@@ -1,0 +1,15 @@
+
+Here we work on adding utility to NFTs and make them into what they're supposed to be.
+
+### The process is pretty simple
+
+1. Imagine yourself 10-20-30 years into the future, using NFTs.
+2. Buidl that!
+
+## Cool we do with NFTs
+**Personas** - Imagine that you leave Facebook but keep your profile and take it with you to twitter. Never fill in those details again! 
+**Instant spaces** - Think of NFTs as tickets and these tickets allow you enter some cool parties/events/places. 
+
+## Cool things we will do with NFTs
+**Gig Marketplace** - Got some virtual skills? Why don't you mint them as NFTs. Each NFT representing a unit of service, or a gig you're willing to perform. Once completed, the NFTs return to you and you can sell them again, and again, and again. 
+
