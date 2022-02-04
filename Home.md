@@ -1,4 +1,4 @@
-# Welcome to the NFT Bonfire's WhiteWiki!
+# Welcome to the NFT Bonfire's Whitewiki!
 
 Here we work on adding utility to NFTs and make them into what they're supposed to be.
 
