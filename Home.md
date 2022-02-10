@@ -22,3 +22,8 @@ NFT is not art, it's not a collectible, and it's not even really a thing. NFT is
 
 Just about anything physical and abstract can be represented by an NFT (as long as it's not fungible anyway...) and anything represented can be traded. The only limit is our imagination. 
 
+## Distributed social networks
+
+A truly distributed social network isn't Facebook on a blockchain.
+
+A truly distributed social network is like polygamy. It is a network that works as a distributes systems with interchangeable parts. In this kind of a network where people can move between networks, or be associated with multiple networks. Just like in real life. 
