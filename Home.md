@@ -22,8 +22,7 @@ Just about anything physical and abstract can be represented by an NFT (as long 
 * **Gig Marketplace** - Got some virtual skills? Why don't you mint them as NFTs. Each NFT representing a unit of service, or a gig you're willing to perform. Once completed, the NFTs return to you and you can sell them again, and again, and again. 
 * **Organizations as NFTs** - An entire business in an NFT. Bank account, registration, permits, IP, and assets. The whole thing, up and running in just 1 click.
 
-## Distributed social networks
+## Open social networks
 
-A truly distributed social network isn't Facebook on a blockchain.
-
-A truly distributed social network is like polygamy. It is a network that works as a distributes systems with interchangeable parts. In this kind of a network where people can move between networks, or be associated with multiple networks. Just like in real life. 
+Web2 social networks are like marriage. You join and you're stuck with them. You can leave if you want, but they get to keep all of your stuff. 
+An open social network is more like polygamy. It is a network that lets you to keep your stuff when you leave, and doesn't get jealous if you subscribe to other networks. It is a systems with interchangeable parts. 
