@@ -2,7 +2,7 @@ I’ve read my fair share of "let me tell you what is this web 3 thing everybody
 
 I had conflicting feelings about writing this because, the truth might be much less exciting than all these other stories. Even though, I really feel like letting this out and I think it would be a great way to set the baseline for this whole project. So, here we go!
 
-# What the F is this Web3 thing, from a developer point of view
+# What is Web3, from a developer point of view
 ## The World Wide Web v1.0
 
 Well, in the beginning there was the internet. And on that internet, there were these websites written in HTML and… well… that it. Just HTML.
